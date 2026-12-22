@@ -30,7 +30,7 @@ public class Library Book{
         }
     }
 
-    public void setTotalCopies(int totalCopies) {
+    public void setTotalCopies(int value) {
         if (value > 0 && value => totalCopies - availableCopies){
             int borrowed = totalCopies - availableCopies;
             totalCopies = value;
