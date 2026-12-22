@@ -16,7 +16,7 @@ public class Library Book{
         setTitle(title);
         setTotalCopies(totalCopies);
         this.availableCopies = 0;
-        id (availableCopies =>0 && availableCopies <= this.totalCopies){
+        if (availableCopies =>0 && availableCopies <= this.totalCopies){
             this.availableCopies = availableCopies;
     }
 
