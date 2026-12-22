@@ -10,4 +10,15 @@ public class Main {
             System.out.println(items[j])
         }
     }
+
+    LibraryBook selected = null;
+    for(LibraryBook item : items) {
+        if(item.getBookId() == searchId) {
+            selected = item;
+            break;
+        }
+    }
+    if(selected == null) {
+        System.out.println("Object not found.");
+    }
 }
