@@ -28,7 +28,7 @@ public class Main {
                         System.out.println(item);
                     }
                 }
-                case 2, 3, 4, 5 -> System.out.println("Seichas napishu funkciyu");
+                case 2, 3, 4, 5 -> complexOptions(scanner, items, vybor);
                 default -> System.out.println("Invalid command, try again.");
             }
         } while(vybor != 0);
@@ -47,6 +47,55 @@ public class Main {
         return scanner.nextInt();
     }
 
+    private static void complexOptions(Scanner scanner, LibraryBook[] items, int n) {
+        int bookId = choiceInt(scanner, "Book ID: ");
 
+        //selected - вместо указа постоянно на массив, я короче сделал так чтобы эта переменная хранила как бы
+        //ссылку на массив который мы будем использовать
+        //удобно с датабазами
+        //Should I explain it in English?
+        LibraryBook selected = null;
+        for (LibraryBook item : items) {
+            if (item.getBookId() == bookId) {
+                selected = item;
+                break;
+            }
+        }
+        if (selected == null) {
+            System.out.println("Object not found.");
+            return;
+        }
+
+        switch (n) {
+            case 2 -> {
+                int amount = choiceInt(scanner, "Return how many? ");
+
+                boolean canReturn = selected.returnBooks(amount);
+
+                System.out.println(canReturn ? "Returned." : "Cannot return.");
+            }
+
+            case 3 -> {
+                int amount = choiceInt(scanner, "Borrow how many? ");
+
+                boolean canBorrow = selected.borrowBooks(amount);
+
+                System.out.println(canBorrow ? "Borrowed." : "Cannot borrow.");
+            }
+
+            case 4 -> {
+                System.out.println("Available: "
+                        + selected.getAvailableCopies());
+            }
+
+            case 5 -> {
+                int total = choiceInt(scanner, "New total: ");
+
+                selected.setTotalCopies(total);
+
+                System.out.println(selected);
+            }
+        }
+    }
 
 }
