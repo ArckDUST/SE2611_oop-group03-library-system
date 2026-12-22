@@ -11,14 +11,14 @@ public class Main {
         }
     }
 
-    LibraryBook selected = null;
-    for(LibraryBook item : items) {
-        if(item.getBookId() == searchId) {
+    /*LibraryBook selected = null;
+    for (LibraryBook item : items) {
+        if (item.getBookId() == searchId) {
             selected = item;
             break;
         }
     }
-    if(selected == null) {
+        if (selected == null) {
         System.out.println("Object not found.");
-    }
+    }*/
 }
