@@ -16,7 +16,7 @@ public class Library Book{
         setTitle(title);
         setTotalCopies(totalCopies);
         this.availableCopies = 0;
-        if (availableCopies =>0 && availableCopies <= this.totalCopies){
+        if (availableCopies >= 0 && availableCopies <= this.totalCopies){
             this.availableCopies = availableCopies;
     }
 
@@ -30,7 +30,7 @@ public class Library Book{
         }
     }
 
-    public void setTotalCopies(int value) {
+    public void setTotalCopies(int totalCopies) {
         if (value > 0 && value => totalCopies - availableCopies){
             int borrowed = totalCopies - availableCopies;
             totalCopies = value;
