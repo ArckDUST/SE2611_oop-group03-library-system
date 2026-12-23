@@ -41,6 +41,7 @@ public class LibraryBook {
         }
     }
 
+    //written by Anel
     public void setTotalCopies(int totalCopies) {
         int borrowed = this.totalCopies - availableCopies;
         if (totalCopies > 0 && totalCopies >= borrowed) {
@@ -61,7 +62,10 @@ public class LibraryBook {
         return true;
     }
 
-    //О смотрите я тоже что-то писала
+    //О командная работа
+    //написали код
+    //посмотрите обнову
+    //правильно
     public boolean borrowBooks(int amount) {
         if (!isValidQuantity(amount) || amount > availableCopies) {
             return false;
