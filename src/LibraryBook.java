@@ -61,6 +61,7 @@ public class LibraryBook {
         return true;
     }
 
+    //О смотрите я тоже что-то писала
     public boolean borrowBooks(int amount) {
         if (!isValidQuantity(amount) || amount > availableCopies) {
             return false;
