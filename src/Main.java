@@ -9,6 +9,12 @@ public class Main {
         items[1] = new LibraryBook("Sample B", 6 ,10);
         items[2] = new LibraryBook("Sample C", 6 ,10);
 
+        /*
+        Все хотят на Сво
+        Все хотят я дам им Zov
+        ДТретью строчку я не помню
+        Едем нагибать хохлов
+         */
         int vybor;
 
         do{
